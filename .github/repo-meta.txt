@@ -1,0 +1,20 @@
+# GitHub repo metadata for freebase-cloud/free-cloud-database
+
+DESCRIPTION (About field / Google title tag):
+Free cloud database — instant free instances for Postgres, MySQL, MongoDB, Redis and 11 more engines
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (11):
+free-database
+cloud-database
+dbaas
+database
+free-tier
+postgres
+mysql
+mongodb
+redis
+clickhouse
+developer-tools
